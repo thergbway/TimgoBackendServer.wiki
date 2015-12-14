@@ -31,7 +31,6 @@ Welcome to the timgo-server wiki!
             "role": "Guitar player",
             "photo_100_url": "/content/user/pic100?userId=1",
             "is_team": false,
-            "details_url": "/details/some_url",
             "posted_timestamp": 1449433140
         }
     ]
